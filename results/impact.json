@@ -1,0 +1,45 @@
+{
+  "revenue_per_purchase_session": 71.75453324378778,
+  "friction_step": "add_to_cart",
+  "scenarios": [
+    {
+      "scenario": "low",
+      "volume": "January",
+      "gap_closed": 0.25,
+      "marginal": 0.25,
+      "b_lift": 0.011643382830175825,
+      "realised": 0.5,
+      "friction_orders_per_month": 14.128799574942656,
+      "friction_revenue_per_month": 869.0422778553301,
+      "checkout_sessions_per_month": 2023.485,
+      "b_purchase_sessions_per_month": 11.780105253059164,
+      "b_revenue_per_month": 845.2759539959528
+    },
+    {
+      "scenario": "base",
+      "volume": "clean window",
+      "gap_closed": 0.5,
+      "marginal": 0.5,
+      "b_lift": 0.03164964581983687,
+      "realised": 0.8,
+      "friction_orders_per_month": 89.06189732062067,
+      "friction_revenue_per_month": 5862.622837911856,
+      "checkout_sessions_per_month": 3274.2053571428573,
+      "b_purchase_sessions_per_month": 82.90195191598714,
+      "b_revenue_per_month": 5948.590864730595
+    },
+    {
+      "scenario": "high",
+      "volume": "clean window",
+      "gap_closed": 0.5,
+      "marginal": 1.0,
+      "b_lift": 0.051655908809497914,
+      "realised": 1.0,
+      "friction_orders_per_month": 178.12379464124135,
+      "friction_revenue_per_month": 11725.245675823711,
+      "checkout_sessions_per_month": 3274.2053571428573,
+      "b_purchase_sessions_per_month": 169.13205335214099,
+      "b_revenue_per_month": 12135.991544846289
+    }
+  ]
+}

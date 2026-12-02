@@ -1,0 +1,16 @@
+run_at,kind,check_name,n,status
+2026-12-02 13:39:13.850081+00:00,row_count,sessions_without_session_start,5272,logged
+2026-12-02 13:39:13.850081+00:00,row_count,int_orders,5372,logged
+2026-12-02 13:39:13.850081+00:00,row_count,raw_purchase_events,5692,logged
+2026-12-02 13:39:13.850081+00:00,row_count,dim_users,270154,logged
+2026-12-02 13:39:13.850081+00:00,row_count,fct_funnel,360129,logged
+2026-12-02 13:39:13.850081+00:00,row_count,int_sessions,360129,logged
+2026-12-02 13:39:13.850081+00:00,row_count,raw_events,4295584,logged
+2026-12-02 13:39:13.850081+00:00,row_count,stg_events,4295584,logged
+2026-12-02 13:39:13.850081+00:00,test,duplicate_users,0,pass
+2026-12-02 13:39:13.850081+00:00,test,revenue_mismatch_orders_vs_funnel_cents,0,pass
+2026-12-02 13:39:13.850081+00:00,test,orphan_events_session_not_in_funnel,0,pass
+2026-12-02 13:39:13.850081+00:00,test,stg_row_count_differs_from_raw,0,pass
+2026-12-02 13:39:13.850081+00:00,test,duplicate_session_keys_int_sessions,0,pass
+2026-12-02 13:39:13.850081+00:00,test,duplicate_session_keys_fct_funnel,0,pass
+2026-12-02 13:39:13.850081+00:00,test,orphan_events_no_session_key,0,pass

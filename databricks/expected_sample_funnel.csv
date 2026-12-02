@@ -1,0 +1,8 @@
+step,open_sessions,closed_sessions
+session_start,35231,35231
+view_item,7688,7525
+add_to_cart,1461,1438
+begin_checkout,1072,556
+add_shipping_info,1073,556
+add_payment_info,696,379
+purchase,496,280

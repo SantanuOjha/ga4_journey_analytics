@@ -1,0 +1,18 @@
+{
+  "step": "add_to_cart",
+  "rate": 0.2632209405501331,
+  "best_week": "2020-12-07",
+  "best_week_rate": 0.3330407523510972,
+  "relative_lift_half_gap": 0.1326258686999604,
+  "orders_per_month": 178.12379464124135,
+  "orders_lo": 152.8042752525908,
+  "orders_hi": 204.19978926820104,
+  "revenue_per_month": 11725.245675823713,
+  "revenue_lo": 9987.506537294215,
+  "revenue_hi": 13513.585594239572,
+  "window_days": 56,
+  "closed_orders_per_month": 1343.0546875,
+  "closed_revenue_per_month": 88408.43638392857,
+  "all_orders_per_month": 1806.1395089285713,
+  "all_revenue_per_month": 116143.52120535714
+}
